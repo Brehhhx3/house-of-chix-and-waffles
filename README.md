@@ -117,3 +117,10 @@ src/
         ├── AccountsView.jsx    # OAuth connected account credentials
         └── ToastView.jsx       # Interactive POS terminal & webhook event stream
 ```
+
+
+## Licensing and reuse
+
+The original application source code in this repository is proposed for release under the [MIT License](LICENSE). This license **does not include** third-party code, the restaurant name or trademarks, supplied logos, photographs, PDF marketing materials, or other brand/media assets. See [ASSET_RIGHTS.md](ASSET_RIGHTS.md) for the scope of this distinction.
+
+This repository contains a demo/simulation interface. Sample people, orders, loyalty activity, and integrations shown in the interface should not be mistaken for verified live customer or payment data. Do not configure production credentials in this public repository.
